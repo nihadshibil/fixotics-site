@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fixotics | Electrical & Plumbing Maintenance in Calicut</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fixotics provides reliable electrical and plumbing maintenance services in Calicut. Fast, affordable and professional technicians.">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f9fb;
+            color: #333;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: auto;
+            opacity: 0.9;
+        }
+
+        .services {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .service-box {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 260px;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .cta {
+            background: #25D366;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .cta h2 {
+            margin-bottom: 15px;
+        }
+
+        .whatsapp-btn {
+            background: white;
+            color: #25D366;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-size: 18px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* Floating button */
+        .floating-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Fixotics</h1>
+        <p>
+            Trusted Electrical & Plumbing Maintenance Services in Calicut.<br>
+            Fast response. Skilled technicians. Honest pricing.
+        </p>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <div class="card">
+                <h3>⚡ Electrical Works</h3>
+                <p>
+                    Wiring, switches, MCB issues, fan & light installation,
+                    power failures and general electrical maintenance.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚿 Plumbing Works</h3>
+                <p>
+                    Leak fixing, pipe replacement, tap installation,
+                    water tank issues and all plumbing maintenance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Need Immediate Service in Calicut?</h2>
+        <p>Chat with Fixotics on WhatsApp and get quick assistance.</p>
+
+        <a id="waMain" class="whatsapp-btn" target="_blank">
+            💬 Chat on WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        © 2026 Fixotics | Electrical & Plumbing Maintenance – Calicut
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a id="waFloat" class="floating-wa" target="_blank">💬</a>
+
+    <script>
+        const phone = "919999999999"; // replace with your number
+        const message = "Hi Fixotics, I need electrical / plumbing maintenance in Calicut.";
+
+        const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+        const waUrl = isMobile
+            ? `https://wa.me/${phone}?text=${encodeURIComponent(message)}`
+            : `https://web.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+
+        document.getElementById("waMain").href = waUrl;
+        document.getElementById("waFloat").href = waUrl;
+    </script>
+
+</body>
+</html>
